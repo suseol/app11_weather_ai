@@ -34,13 +34,14 @@ flutter run
 | `lib/services/` | 날씨, 위치, 클라우드 사진, 음성 정리(이제 AI Logic 사용) |
 | `checkpoints/` | 단계(S01~S04)를 마친 코드. 수업 중 놓쳤을 때 따라잡는다. **`S04/`가 최종 완성본**(폴더 안 README) |
 | `firebase/` | 보안 규칙 원본(지난 실습과 같음) |
+| `test_photos/` | 사진 판정 시험용 사진. 갤러리에 넣어 쓴다(앱 코드에서는 쓰지 않음) |
 
 ## 에뮬레이터 준비
 
 - 위치 정확도 창이 나오면 **Turn on**
 - Extended controls → Location에서 위치를 천안 부근으로
 - 카메라가 바로 꺼지면 Device Manager → 편집 → Camera Back을 **VirtualScene**으로
-- 갤러리 사진: 촬영 시각(EXIF)이 있는 JPEG를 에뮬레이터 창에 끌어다 놓기
+- 갤러리 사진: 촬영 시각(EXIF)이 있는 JPEG를 에뮬레이터 창에 끌어다 놓기. 사진 판정 시험용 사진(날씨, 셀카, 경계 사례)은 `test_photos/`에 있다(폴더 안 README)
 
 ## 팀 프로젝트에서 AI Logic을 쓰려면
 
