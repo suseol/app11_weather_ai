@@ -32,7 +32,7 @@ flutter run
 | `lib/screens/ask_ai_page.dart` | AI에게 묻기 화면(질문, 예시, 함수 호출 기록) |
 | `lib/screens/` | 홈 화면, 사진 등록 화면 |
 | `lib/services/` | 날씨, 위치, 클라우드 사진, 음성 정리(이제 AI Logic 사용) |
-| `checkpoints/` | 단계(S01~S04)를 마친 코드. 수업 중 놓쳤을 때 따라잡는다(폴더 안 README) |
+| `checkpoints/` | 단계(S01~S04)를 마친 코드. 수업 중 놓쳤을 때 따라잡는다. **`S04/`가 최종 완성본**(폴더 안 README) |
 | `firebase/` | 보안 규칙 원본(지난 실습과 같음) |
 
 ## 에뮬레이터 준비
